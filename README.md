@@ -2,7 +2,7 @@
 
 > Build, connect, and deploy Power Apps Code Apps using AI — from scaffold to `pac code push` in minutes.
 
-Built by **[Binary Republik](https://blog.binaryrepublik.com)** | Fills the gap in the official `microsoft/power-platform-skills` marketplace.
+Built by **[Rahul Mittal](https://www.linkedin.com/in/rahulm28/)** | Fills the gap in the official `microsoft/power-platform-skills` marketplace.
 
 ---
 
@@ -23,14 +23,14 @@ The `microsoft/power-platform-skills` repo has plugins for Power Pages and Model
 ### Install the plugin in Claude Code
 
 ```bash
-/plugin marketplace add binaryrepublik/power-apps-code-apps-skills
+/plugin marketplace add rahulm-28/power-apps-code-apps-skills
 /plugin install code-apps@power-apps-code-apps-skills
 ```
 
 ### Install the plugin in GitHub Copilot CLI
 
 ```bash
-gh copilot plugin marketplace add binaryrepublik/power-apps-code-apps-skills
+gh copilot plugin marketplace add rahulm-28/power-apps-code-apps-skills
 gh copilot plugin install code-apps@power-apps-code-apps-skills
 ```
 
@@ -142,7 +142,7 @@ When adding new skills or commands:
 
 ## License
 
-MIT — © Binary Republik
+MIT — © Rahul Mittal
 
 ---
 
@@ -151,4 +151,4 @@ MIT — © Binary Republik
 - [microsoft/power-platform-skills](https://github.com/microsoft/power-platform-skills) — Official Power Pages and Model Apps plugins
 - [microsoft/PowerAppsCodeApps](https://github.com/microsoft/PowerAppsCodeApps) — Official samples and templates
 - [Power Apps Code Apps docs](https://learn.microsoft.com/en-us/power-apps/developer/code-apps/)
-- [Binary Republik blog](https://blog.binaryrepublik.com)
+- [Rahul Mittal on LinkedIn](https://www.linkedin.com/in/rahulm28/)

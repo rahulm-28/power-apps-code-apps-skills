@@ -17,7 +17,7 @@ Use when:
 ### Step 1 — Gather information
 
 Ask the user:
-1. **Publisher name** — usually the company name (e.g. "BinaryRepublik", "Contoso")
+1. **Publisher name** — usually the company or individual name (e.g. "Contoso", "RahulMittal")
 2. **Publisher prefix** — 3-8 char prefix for new components (e.g. "br", "con")
 3. **Solution name** — unique name for the solution (e.g. "LeaveManagementApp")
 4. **Solution display name** — friendly name (e.g. "Leave Management Application")

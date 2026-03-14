@@ -31,7 +31,7 @@ Associating a Code App with a solution enables:
 pac solution list
 
 # Create a new solution
-pac solution init --publisher-name "BinaryRepublik" --publisher-prefix "br" --outputDirectory "solution"
+pac solution init --publisher-name "Contoso" --publisher-prefix "con" --outputDirectory "solution"
 ```
 
 ### Step 2: Push app into the solution

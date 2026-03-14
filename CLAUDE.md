@@ -201,8 +201,6 @@ For deep reference on any topic, read the skill files:
 
 ## About this plugin
 
-Built by **Binary Republik** | [blog.binaryrepublik.com](https://blog.binaryrepublik.com)
+Built by **Rahul Mittal** | [linkedin.com/in/rahulm28](https://www.linkedin.com/in/rahulm28/)
 
 Fills the gap in the `microsoft/power-platform-skills` marketplace — Power Pages and Model Apps plugins exist officially, but **Code Apps** do not. This plugin provides the missing piece.
-
-For issues or contributions: https://github.com/binaryrepublik/power-apps-code-apps-skills
