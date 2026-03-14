@@ -1,0 +1,16 @@
+{
+  "version": "1.1.0",
+  "plugins": [
+    {
+      "name": "code-apps",
+      "displayName": "Power Apps Code Apps",
+      "description": "Scaffold, develop, connect, and deploy Power Apps Code Apps using React/Vue/TypeScript with full Power Platform connector and Dataverse integration. Covers the complete lifecycle from project init to pac code push.",
+      "path": "plugins/code-apps",
+      "version": "1.1.0",
+      "author": "Binary Republik",
+      "homepage": "https://blog.binaryrepublik.com",
+      "repository": "https://github.com/binaryrepublik/power-apps-code-apps-skills",
+      "tags": ["power-platform", "power-apps", "code-apps", "react", "dataverse", "vite", "typescript"]
+    }
+  ]
+}
